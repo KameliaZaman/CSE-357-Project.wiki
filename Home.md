@@ -1,14 +1,14 @@
 **Naming Conventions:**
 
 **Variable Name: **
-	Variable names should be in camelCase. 
+Variable names should be in camelCase. 
 _Example:_
 myWordFile
 pictureEdit
 isTeacher
 
 **Constants Name:** 
-	Constants are usually defined on a module level and written in all capital letters with underscores separating words.
+Constants are usually defined on a module level and written in all capital letters with underscores separating words.
 _Example:_
 MAX_VALUE
 TOTAL_TEACHER
