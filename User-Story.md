@@ -4,6 +4,130 @@ As a student, I want login system to my personal workspace so that I can find my
 ## Confirmation: 
 * ### Success: 
 > * Valid student can log in and go desired section.
-* ### Failure: 
-> * Display message. 
+* ### Failure: Display message-
 > * Unsuccessful attempt.
+# User Story-2:
+## Card: 
+As a student, I want recording of the class lectures so that I can view them later if I’d been absent in a class.
+## Confirmation: 
+* ### Success: 
+> * Student can see the class video
+> * Video opens.
+* ### Failure: Display message-
+> * Content not found.
+> * Check your internet connection.
+# User Story-3:
+## Card:
+As a student, I want discussions facility so that I can discuss on topic with my classmates.
+## Confirmation:
+* ### Success:
+> * Student can discuss with their teammates
+> * Chat option (Direct or in group)
+* ### Failure: Display message-
+> * You have no forum 
+> * Check your net connection
+# User Story-4:
+## Card:
+As a student, I want to have recent update over the topics so that I can catch the flow of classes.
+## Confirmation:
+* ### Success:
+> * Students can view class plan for each course.
+> * New updates.
+* ### Failure: Display message-
+> * Course not found.
+> * No new updates
+> * Please check your net connection
+# User Story-5:
+## Card:
+As a student, I want previous sample questions or some practice questions so that I can get idea of question pattern for a particular course.
+## Confirmation:
+* ### Success:
+> * Student can view previous year questions
+> * What teachers upload
+> * What previously uploaded
+* ### Failure: Display message-
+> * No previous questions found
+> * Page not found
+> * Check your network connection
+# User Story-6:
+## Card:
+As a student, I want auto grading system so that I can view my progress instantly.
+## Confirmation:
+* ### Success:
+> * Students can get evaluation of their examination instantly.
+> * Correct answers and wrong answers are marked.
+> * Your level is good/bad/excellent
+* ### Failure: Display messages-
+> * Unsuccessful submission.
+> * Attend at least one exam to see your grades
+# User Story-7:
+## Card:
+As a student, I want solution sheet of questions so that I can review correct answers.
+## Confirmation:
+* ### Success:
+> * Students can view answer sheet for every examination they attended.
+> * Search for course no. and test no. to find answer sheet.
+* ### Failure: Display message-
+> * Unavailable question no.
+> * Solution sheet for this exam hasn’t been published yet.
+> * Page not found.
+> * Check your internet connection.
+# User Story-8:
+## Card:
+As a student, I want to see the highest mark on a test so that I can be more competitive.
+## Confirmation:
+* ### Success:
+> * Students will be able to view highest obtained mark of each test
+> * Search for course no. and exam no. to find who obtained highest mark
+* ### Failure: Display message-
+> * Result not published yet.
+> * Exam no./ course no. not found.
+> * Page not found.
+# User Story-9:
+## Card:
+As a student, I want to read articles on various topic so that I can enrich my knowledge.
+## Confirmation:
+* ### Success:
+> * Students will find various journal based on their interests 
+> * Journal available.
+> * Tap to download PDF or view online.
+> * See more.
+* ### Failure: Display message-
+> * Article not found.
+> * Check your network connection.
+# User Story-10:
+## Card:
+As a teacher, I want a class attendance system so that I can make sure that each student join my class.
+## Confirmation:
+* ### Success:
+> * Teachers will see number of attendees for each of the class.
+> * Name of the present students.
+> * ‘X’ has attended no class
+* ### Failure: Display messages-
+> * No class, no student present.
+> * Class rescheduled. 
+# User Story-11:
+## Card:
+As a teacher, I want to keep a record of the performance of my students so that I can get idea of their progress.
+## Confirmation:
+* ### Success:
+> * Teacher can see his/her student progress
+> * Your best student is ‘x’
+> * ‘x’ didn't attempt any exam . Take care of him/her
+* ### Failure: Display messages-
+> * No record available
+> * First select your students and send them an invitation to your group
+
+
+
+
+
+
+
+
+
+
+
+
+
+
