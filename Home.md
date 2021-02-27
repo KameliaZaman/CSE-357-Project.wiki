@@ -1,4 +1,4 @@
-# **Naming Conventions:**
+**Naming Conventions:**
 
 **Variable Name: **
 	Variable names should be in camelCase. 
