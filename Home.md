@@ -1,0 +1,1 @@
+Welcome to covid-19_exam_application wiki!
