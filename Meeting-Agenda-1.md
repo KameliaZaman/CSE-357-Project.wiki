@@ -1,5 +1,5 @@
 **Date/Location**\
-28-February-2021 at 8:00 PM in google meet
+25-February-2021 at 8:00 PM in google meet
 
 **Information Updates/Reminders**\
 **=============================**
@@ -13,8 +13,8 @@
 
 **General Items**\
 **=============**
-* Trello board created now a GitHub repository is needed.
+* Need a Trello board and GitHub Repository.
 * Need GitHub wiki pages to document project details.
-* Sabrina Afrin Toma and Kamelia Zaman Moon will work on Coding Standards .
-* Tasmim Sultana, Fatima Jannat Tisha and Umma Salma will work on Documentation. They will come up with a brief summary of the usage, advantages and disadvantages for source code level documentation.
+* Should allocate one or two people for selecting coding standards.
+* Allocate two or three people to work on Documentation. They will come up with a brief summary of the usage, advantages and disadvantages for source code level documentation.
 
