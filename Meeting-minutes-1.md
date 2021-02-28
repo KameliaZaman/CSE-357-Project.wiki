@@ -16,10 +16,10 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 ### Actions
 =======
 
-1.Create a Trello board.
-2.Create a new channel in Slack for discussion.
-3. Selecting Coding standard.
-4. Documentation.
+1. Create a Trello board.
+1. Create a new channel in Slack for discussion.
+1. Selecting Coding standard.
+1. Documentation.
 
 ### List of different team members allocated to different action:
 
