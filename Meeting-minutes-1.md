@@ -17,8 +17,8 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 
 1. Create a Trello board.
 1. Create a new channel in Slack for discussion.
-1. Selecting Coding standard.
-1. Documentation.
+1. Assigning Coding Standard members.
+1. Assigning Documentation Tool members.
 
 ### List of different team members allocated to different action:
 
