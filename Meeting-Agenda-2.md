@@ -2,8 +2,7 @@
 06-February-2021 at 10:00 PM in google-meet
 
 ## Information Updates/Reminders
-**=============================**
-* The next 6-8 weeks, we are going to work on an Online Exam app.
+* The next 1 week, we are going to work on writing about software requirements specifications in overleaf and the we will add this to wiki.
 * Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
 
 **Decisions Needed**\
