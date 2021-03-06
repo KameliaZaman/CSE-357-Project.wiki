@@ -9,7 +9,8 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 
 ### Decisions:
 
-* We will use 
+* We will use overleaf as our workplace
+
 
 ### Actions:
 
