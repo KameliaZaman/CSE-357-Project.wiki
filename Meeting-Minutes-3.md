@@ -15,14 +15,25 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 
 1. Create a new Trello List.
 1. Create a Overleaf draft for SRS share link.
-1. Assigning Coding Standard members.
-1. Assigning Documentation Tool members.
+1. Complete draft for project purpose.
+1. Complete draft for intended audience.
+1. Complete draft for intended use.
+1. Complete draft for product scope.
+1. Complete draft for risk definition.
+1. Complete draft for user classes & characteristics.
+1. Complete draft for user needs.
+1. Complete draft for product scope.
 
 ### List of different team members allocated to different action:
 
 | Action | Allocated team member(s) | deadline |
 | --- | --- | --- |
 | Action-1 | SAT | 06/03/2021 |
-| Action-2 | SAT | 05/03/2021 |
-| Action-3 | SAT,KZM | 28/02/2021 |
-| Action-4 | TS,FZT,US | 28/02/2021 |
+| Action-2 | SAT | 06/03/2021 |
+| Action-3 | US | 08/03/2021 |
+| Action-4 | US | 08/03/2021 |
+| Action-5 | US | 08/03/2021 |
+| Action-6 | KZM | 08/03/2021 |
+| Action-7 | KZM | 08/03/2021 |
+| Action-8 | SAT | 08/03/2021 |
+| Action-8 | SAT | 08/03/2021 |
