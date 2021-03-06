@@ -1,7 +1,7 @@
 ## Date/Location
 06-February-2021 at 10:00 PM in google-meet
 
-**Information Updates/Reminders**\
+## Information Updates/Reminders
 **=============================**
 * The next 6-8 weeks, we are going to work on an Online Exam app.
 * Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
