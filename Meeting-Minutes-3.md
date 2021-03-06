@@ -23,8 +23,12 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 1. Complete draft for user classes & characteristics.
 1. Complete draft for user needs.
 1. Complete draft for operating environment.
-1. Complete draft for operating environment.
-1. Complete draft for operating environment.
+1. Complete draft for constraints.
+1. Complete draft for assumptions.
+1. Complete draft for functional requirements.
+1. Complete draft for no-functional requirements.
+1. Complete draft for appendices.
+1. Complete draft for glossary.
 
 ### List of different team members allocated to different action:
 
@@ -38,4 +42,7 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 | Action-6 | KZM | 08/03/2021 |
 | Action-7 | KZM | 08/03/2021 |
 | Action-8 | SAT | 08/03/2021 |
+| Action-9 | SAT | 08/03/2021 |
+| Action-9 | SAT | 08/03/2021 |
+| Action-9 | SAT | 08/03/2021 |
 | Action-9 | SAT | 08/03/2021 |
