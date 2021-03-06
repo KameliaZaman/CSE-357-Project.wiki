@@ -48,6 +48,15 @@ public class practiseQuestionUpload { \
   int x = 5; \
 }
 
+### Interface name:
+Interface name should be in camelCase. 
+
+**Example:**
+
+public class practiseQuestionUpload { \
+  int x = 5; \
+}
+
 ### Exception name:
 Exception Name should  be in PascalCasing 
 
