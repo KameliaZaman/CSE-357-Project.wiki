@@ -3,17 +3,18 @@
 
 ## Information Updates/Reminders
 * The next 1 week, we are going to work on writing about software requirements specifications in overleaf and the we will add this to wiki.
-* Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
+* Everyone should be able to use git, GitHub wiki’s, Trello, Slack, Overleaf.
 
-**Decisions Needed**\
-**===============**
-* Decision about the programming language that we will use in the project.
-* Decision about the frameworks (for implementation purposes) that we will use in the project.
+## Decisions Needed
 
-**General Items**\
-**=============**
-* Need a Trello board and GitHub Repository.
-* Need GitHub wiki pages to document project details.
-* Should allocate one or two people for selecting coding standards.
-* Allocate two or three people to work on Documentation. They will come up with a brief summary of the usage, advantages and disadvantages for source code level documentation.
+* Decision about the software requirements that are quite fundamentals for the project.
+* Decision about the skill of writing the srs in latex for the project.
+
+## General Items
+
+* Need a Trello board, Slack channel and GitHub Repository.
+* Need individual Overleaf account for editing.
+* Need GitHub wiki pages to write down the requirements.
+* Divide writings between all members equally.
+* Allocate two or three people to work on Documentation..
 
