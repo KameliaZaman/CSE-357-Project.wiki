@@ -1,5 +1,5 @@
 ## Date/Location
-06-February-2021 at 10:00 PM in google-meet
+06-March-2021 at 10:00 PM in google-meet
 
 ## Information Updates/Reminders
 * The next 1 week, we are going to work on writing about software requirements specifications in overleaf and the we will add this to wiki.
