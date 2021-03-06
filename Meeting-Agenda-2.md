@@ -16,5 +16,5 @@
 * Need individual Overleaf account for editing.
 * Need GitHub wiki pages to write down the requirements.
 * Divide writings between all members equally.
-* Allocate two or three people to work on Documentation..
+
 
