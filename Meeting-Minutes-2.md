@@ -9,8 +9,8 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 
 ### Decisions:
 
-* We will use this as a coding standard throughout this whole project.
-* This documentation tool will be used here.
+* Coding Standard is selected for this whole project.
+* Documentation Tool is selected.
 
 ### Actions:
 
