@@ -1,18 +1,52 @@
-# Software Requirements Specification for
-# Online Class & Examination Application
+# Software Requirements Specification<br/>for<br/>Online Class and Examination System
 
-### Prepared By
-Tasmim Sultana - 129 \
-Fatama Jannat Tisha - 131 \
-Kamelia Zaman Moon - 299 \
-Umma Salma - \
-Sabrina Afrin Toma - 
+**Prepared by**\
+Tasmim Sultana (129)\
+Fatama Jannat Tisha (131)\
+Kamelia Zaman Moon (299)\
+Umma Salma (302)\
+Sabrina Afrin Toma (304)\
+\
+\
+**Jahangirnagar University**\
+**Software Engineering (CSE-357)**\
+**9 March 2021**
 
+# Chapter 1
+## Introduction
+### 1.1  Purpose
+### 1.2  Intended Audience
+### 1.3  Intended Use
+### 1.4  Product Scope
+Basically this web based application is for students and teachers to conduct classes and examinations remotely. This is completely a new application that we will build from scratch which will contain some features and will ease up the difficulties that students and teachers are facing when they can’t conduct offline classes and examinations.
 
+Benefits of this web application:
+1. Both teachers and students can use Cov-19 exam app from home.
+2. Teachers can upload their class recordings for the students.
+3. Students can find lecture slides uploaded by their teachers.
+4. Teachers can keep a record of class attendance by taking a sudden test in the class and record the marks.
+5. Students can find previous tutorials and final question papers uploaded by teachers or admin.
+6. Students can see the practice questions uploaded by teachers for them to practice before attempting any final exams to check their skills .
+7. Students can attend tutorial examinations which are uploaded by teachers in the app.
+8. Students can find their tutorial marks instantly for every quiz exam and the marks will also be stored in teacher’s records.
+9. Teachers can see all of his students’ performance and their level from their performances in previous examinations.
+10. Students can explore blogs related to their interests.
+11. Students can create a forum among themselves and discuss any topic with others.
+12. Students can directly message the teachers if they need help.
 
-### Jahangirnagar University
+Objective of our web application is to:
+1. Provide facilities for keeping student records to teachers.
+2. Provide facilities for attending exams and classes to students.
 
+Goals:
+1. Our goal is to ensure that students wouldn’t get behind when there’s no scope for conducting offline classes.
+2. We are providing online service so that students can keep track with the classes.
+3. Teachers can view students performance easily and take care of them.4. Students can enrich their knowledge reading the blogs
 
+### 1.5  Risk Definition
+1. For unstable network connection, during the sudden test, any student can get disconnected.
+2. Too many user at a same time can cause traffic.
+3. As the storage is fixed, too many files can cause storage exceed.
 
 # Chapter 3
 ## Requirements
