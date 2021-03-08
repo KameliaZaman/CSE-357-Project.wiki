@@ -52,7 +52,7 @@ Goals:
 ## Requirements
 ### 3.1 Functional Requirements
 1. As a student\
- I want login system to my personal workspace so that I can find my study materials there and attend examinations.\
+ I want login system to my personal workspace so that I can find my study materials there and attend examinations.
 
 **Confirmation**
 - Success
@@ -61,16 +61,6 @@ Goals:
   - Incorrect password/email address
   - Check your internet connection
   
-2. As a student \
- I want recording of the class lectures so that I can view them later if I’d been absent in a class.
-
-**Confirmation**
-- Success
-  - Students can watch all the class records uploaded by the teacher.
-- Failure : Display message
-  - Content not found .
-  - Check your internet connection .
-
 2. As a student \
  I want recording of the class lectures so that I can view them later if I’d been absent in a class.
 
@@ -95,8 +85,8 @@ Goals:
  I want recording of the class lectures so that I can view them later if I’d been absent in a class.
 
 **Confirmation**
-- Success
-  - Students can watch all the class records uploaded by the teacher.
+- Success : Student can see the class video
+  - Video opens.
 - Failure : Display message
   - Content not found .
   - Check your internet connection .
@@ -116,10 +106,12 @@ Goals:
  I want previous sample questions or some practice questions so that I can get idea of question pattern for a particular course.
 
 **Confirmation**
-- Success
-  - Students can watch all the class records uploaded by the teacher.
+- Success : Student can view previous year questions
+  - what teachers upload
+  - what previously uploaded
 - Failure : Display message
-  - Content not found .
+  - No previous question found
+  - Page not found .
   - Check your internet connection .
 
 7. As a student \
@@ -130,7 +122,6 @@ Goals:
   - what teachers upload
   - what previously uploaded
 - Failure : Display message
-  - No previous question found
   - Content not found .
   - Check your internet connection .
 
