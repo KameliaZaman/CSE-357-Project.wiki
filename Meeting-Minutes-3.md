@@ -1,18 +1,18 @@
-###  Date/Location:
+##  Date/Location:
 06-March-2021 at 10:00 PM in Google meet
-### Attendees: 
+## Attendees: 
 Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina Afrin Toma(SAT), Umma Salma(US)
 ### Start Time: 
 10:00 PM
 ### End Time: 
 10:40 PM
 
-### Decisions:
+## Decisions:
 
 * We will use overleaf as our workplace
 
 
-### Actions:
+## Actions:
 
 1. Create a new Trello List.
 1. Create a Overleaf draft for SRS share link.
@@ -31,7 +31,7 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 1. Complete draft for appendices.
 1. Complete draft for glossary.
 
-### List of different team members allocated to different action:
+## List of different team members allocated to different action:
 
 | Action | Allocated team member(s) | deadline |
 | --- | --- | --- |
