@@ -60,19 +60,25 @@ Goals:
 ### 1.5  Risk Definition
 1. For unstable network connection, during the sudden test, any student can get disconnected.
 2. Too many user at a same time can cause traffic.
-3. As the storage is fixed, too many files can cause storage exceed. \
-
+3. As the storage is fixed, too many files can cause storage exceed.
 # Chapter 2
-## Overall Description
-We are going to build a web based application that will provide very useful services to both students and teachers when it's difficult for them to conduct offline classes. It will be a common platform for service takers (students and teachers) and service provider (institution authority). This is completely a new product and we are going to build it from scratch. 
+### 2.3 Operating Environment:
+Operating Environment for Online class and Examination application are:
 
-### User Classes and Characteristics
-This application helps teachers to take online classes mainly in this pandemic situation. But still applicable after ending the pandemic as this application have many ways to keep lecture updated and helps student to have a good preparation and teacher can easily track on their students. 
-1.  users can be teachers 
-2.  users can be students 
+1. Operating System: Operating System those supports browsing.
+1. Database: SQL.
+1. Platform: Java, Spring framework.
 
-### User Needs
-This application is for taking online classes also share materials through online platform. Teachers can be interactive in this way and students can have the best help from teachers as well as their friends. They can view lectures , slides also take exam to have a brainstorming. Also they can browse the articles . Teachers can give advices also can announce a important issues. Students have a subject code to login the particular class and access the materials
+### 2.4 Constraints
+1. We have to develop the application in the java programming language.
+1. The developed application must work in the client's operating system which can be Unix, Windows, or Mac Os.
+1. We have to complete this app within 4 months.
+
+### 2.5 Assumption
+1. Users are comfortable with the English language.
+1. Users have prior information about online examinations.
+1. Users have basic knowledge and are comfortable using the general-purpose application. 
+1. Users have devices that support the internet connection.
 
 # Chapter 3
 ## Requirements
@@ -82,8 +88,8 @@ This application is for taking online classes also share materials through onlin
 
 **Confirmation**
 - Success
-  - Valid student can log in and go desired section.
-- Failure : Display message
+  - Valid students can log in and go the desired section.
+- Failure: Display message
   - Incorrect password/email address
   - Check your internet connection
   
@@ -93,12 +99,12 @@ This application is for taking online classes also share materials through onlin
 **Confirmation**
 - Success
   - Students can watch all the class records uploaded by the teacher.
-- Failure : Display message
-  - Content not found .
-  - Check your internet connection .
+- Failure: Display message
+  - Content not found.
+  - Check your internet connection.
 
 3. As a student\
- I want discussions facility so that I can discuss on topic with my classmates.
+ I want a discussion facility so that I can discuss on topic with my classmates.
 
 **Confirmation**
 - Success
