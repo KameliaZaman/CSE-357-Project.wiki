@@ -161,6 +161,40 @@ As a teacher I want to run my codes which I get from students with online IDE so
 ### Failure: 
 > * compilation error.
 > * Time limit exceed.
+#  User Story-16:
+As a student I want to submit my assignments so that I can complete my tasks.
+## Confirmation:
+### Success:
+> * Upload your assignment.
+> * Hand in.
+> * Successfully submitted.
+### Failure:
+> * Uploading error.
+> * Not submitted.
+# User Story-17:
+As a teacher I want to set deadlines so that I can see which students submit in time.
+## Confirmation:
+### Success:
+> * Set due date.
+> * 30 students submitted.
+### Failure:
+> * Connection lost.
+# User Story-18:
+As a teacher I want to assignments grading options so that I can grade my students.
+## Confirmation:
+### Success:
+> * Choose grade.
+> * You graded 'x'.
+### Failure:
+> * 'x' hasn't submitted yet.
+# User Story-19:
+As a teacher I want to detect plagiarisms so that I can ensure none copied.
+## Confirmation:
+### Success:
+> * Check report.
+> * No match found.
+### Failure:
+> * 'x' hasn't submitted yet.
 
 
 
