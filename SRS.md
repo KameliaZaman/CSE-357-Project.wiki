@@ -12,6 +12,15 @@ Sabrina Afrin Toma (304)\
 **Software Engineering (CSE-357)**\
 **9 March 2021**
 
+# Revision History
+| Revision | Date | Authors | Description |
+| --- | --- | --- | --- |
+| 1.0 | 06.03.2021 | Kamelia Zaman Moon |   |
+| 2.0 | 07.03.2021 | Tasmim Sultana |   |
+| 3.0 | 08.03.2021 | Sabrina Afrin Toma |   |
+| 4.0 | 09.03.2021 | Umma Salma |   |
+| 5.0 | 10.03.2021 | Fatama Jannat Tisha |   |
+
 # Chapter 1
 ## Introduction
 For decades, education was relegated to stifling classrooms with blackboards and uncomfortable desks. Today, students of all ages and experience levels have far more options including online classes. Again there is sometimes when doing classes and giving examinations physically can become very tough such as global pandemic, critical weather etc, then online educational portal can be more reliable.
@@ -63,6 +72,17 @@ Goals:
 2. Too many user at a same time can cause traffic.
 3. As the storage is fixed, too many files can cause storage exceed.
 # Chapter 2
+## Overall Description
+We are going to build an application that will provide very useful services to both students and teachers when it’s difficult for them to conduct offline classes. It will be a common platform for service takers (students and teachers) and service provider (institution authority). This is completely a new product and we are going to build it from scratch.
+
+### 2.1  User Classes and Characteristics
+This application helps teachers to take online classes mainly in this pandemic situation. But still applicable after ending the pandemic as this application have many ways to keep lecture updated and helps student to have a good preparation and teacher can easily track on their students.
+1. users can be teachers
+2. users can be students
+
+### 2.2  User Needs
+This application is for taking online classes also share materials through online platform. Teachers can be interactive in this way and students can have the best help from teachers as well as their friends. They can view lectures, slides also take exam to have a brainstorming. Also they can browse the articles. Teachers can give advises also can announce a important issues. Students have a subject code to login the particular class and access the materials.
+
 ### 2.3 Operating Environment:
 Operating Environment for Online class and Examination application are:
 
