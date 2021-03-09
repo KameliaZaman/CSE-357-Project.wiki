@@ -14,8 +14,9 @@ Sabrina Afrin Toma (304)\
 
 # Chapter 1
 ## Introduction
+For decades, education was relegated to stifling classrooms with blackboards and uncomfortable desks. Today, students of all ages and experience levels have far more options including online classes. Again there is sometimes when doing classes and giving examinations physically can become very tough such as global pandemic, critical weather etc, Then online educational portal can be more reliable.
 ### 1.1  Purpose
-To Create a " " Web Application that provides the ability, without being physically presented in classroom, to manage classes and examinations, keep record of each class, review lectures immediately, submit assignments and communicate with peers and professors, make available question banks of previous tutorials and semesters and solve, make economical-friendly, take benefits of auto-grading that lessens the stress of checking answer scripts manually, check plagiarism of each answer, make flexible learning schedules.
+To Create this Web Application that provides the ability, without being physically presented in classroom, to manage classes and examinations, keep record of each class, review lectures immediately, submit assignments and communicate with peers and professors, make available question banks of previous tutorials and semesters and solve, make economical-friendly, take benefits of auto-grading that lessens the stress of checking answer scripts manually, check plagiarism of each answer, make flexible learning schedules.
 ### 1.2  Intended Audience
 1. Developers
 2. Project testers
