@@ -54,7 +54,8 @@ Objective of our web application is to:
 Goals:
 1. Our goal is to ensure that students wouldn’t get behind when there’s no scope for conducting offline classes.
 2. We are providing online service so that students can keep track with the classes.
-3. Teachers can view students performance easily and take care of them.4. Students can enrich their knowledge reading the blogs
+3. Teachers can view students performance easily and take care of them.
+4. Students can enrich their knowledge reading the blogs
 
 ### 1.5  Risk Definition
 1. For unstable network connection, during the sudden test, any student can get disconnected.
