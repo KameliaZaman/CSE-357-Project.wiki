@@ -1,9 +1,9 @@
 # User Story-1:
 ## Card: 
-As a student, I want login system to my personal workspace so that I can find my study materials there and attend examinations.
+As a student, I want login system with my student ID  to my personal workspace so that I can find my study materials there and attend examinations.
 ## Confirmation: 
 * ### Success: 
-> * Valid student can log in and go desired section.
+> * Valid student can log in and can see home screen .
 * ### Failure: Display message-
 > * Unsuccessful attempt.
 # User Story-2:
@@ -11,8 +11,8 @@ As a student, I want login system to my personal workspace so that I can find my
 As a student, I want recording of the class lectures so that I can view them later if I’d been absent in a class.
 ## Confirmation: 
 * ### Success: 
-> * Student can see the class video
-> * Video opens.
+> * Student can see the uploadse
+> * Video opens
 * ### Failure: Display message-
 > * Content not found.
 > * Check your internet connection.
@@ -49,17 +49,19 @@ As a student, I want previous sample questions or some practice questions so tha
 > * No previous questions found
 > * Page not found
 > * Check your network connection
+
 # User Story-6:
 ## Card:
 As a student, I want auto grading system so that I can view my progress instantly.
 ## Confirmation:
 * ### Success:
-> * Students can get evaluation of their examination instantly.
-> * Correct answers and wrong answers are marked.
+> * Students can get evaluation of their examination instantly. If student is absent in any exam then that will be counted as 0. 
+> * Correct answers and wrong answers are marked. No negative marking .
 > * Your level is good/bad/excellent
 * ### Failure: Display messages-
 > * Unsuccessful submission.
 > * Attend at least one exam to see your grades
+
 # User Story-7:
 ## Card:
 As a student, I want solution sheet of questions so that I can review correct answers.
@@ -83,14 +85,16 @@ As a student, I want to see the highest mark on a test so that I can be more com
 > * Result not published yet.
 > * Exam no./ course no. not found.
 > * Page not found.
+> * Not applicable for practice questions
 # User Story-9:
 ## Card:
 As a student, I want to read articles on various topic so that I can enrich my knowledge.
 ## Confirmation:
 * ### Success:
+> * After entering the page student can select topic from the blogs menu. 
 > * Students will find various journal based on their interests 
 > * Journal available.
-> * Tap to download PDF or view online.
+> * Bookmark options .
 > * See more.
 * ### Failure: Display message-
 > * Article not found.
@@ -100,6 +104,8 @@ As a student, I want to read articles on various topic so that I can enrich my k
 As a teacher, I want a class attendance system so that I can make sure that each student join my class.
 ## Confirmation:
 * ### Success:
+> * Student test will be happened for taking attendance at the middle and end of the class. This will be happened automatically while attending the 
+    practice exam 
 > * Teachers will see number of attendees for each of the class.
 > * Name of the present students.
 > * ‘X’ has attended no class
@@ -111,6 +117,7 @@ As a teacher, I want a class attendance system so that I can make sure that each
 As a teacher, I want to keep a record of the performance of my students so that I can get idea of their progress.
 ## Confirmation:
 * ### Success:
+> * Automated rank will be created by the marks they get. ( Attendance marks+ tutorial marks)  
 > * Teacher can see his/her student progress
 > * Your best student is ‘x’
 > * ‘x’ didn't attempt any exam . Take care of him/her
@@ -118,7 +125,52 @@ As a teacher, I want to keep a record of the performance of my students so that 
 > * No record available
 > * First select your students and send them an invitation to your group
 
+# User Story-12:
+As a student I want topic wise question to have a good preparation . 
+## Confirmation:
+* ### Success:
+> * Found the topic 
+> * View the question. 
+> * Year wise and topic wise listed. 
 
+### Failure: 
+> * No such topic founded
+
+# User Story-13:
+As a student I want to inform teacher so that I can get any help or leave. 
+## Confirmation: 
+* ### Success:
+> * Teacher Founded
+> * Compose message
+> * Send Message
+> * Message Delivered
+
+### Failure:
+> * Teacher not found
+> * Message not sent
+> * Unseen 
+
+# User Story-14:
+As a teacher I want to chat with students so that they can get help from me.
+ ## Confirmation:
+### Success: 
+> * Message Sends
+> * get messages
+
+### Failure: 
+> * Net issues
+> * Message not sent
+
+# User Story -15:
+As a teacher I want to run my codes which I get from students so that I can check them.
+## Confirmation: 
+### Success: 
+> * Code compiled successfully
+> * show outputs
+
+### Failure: 
+> * compilation error
+> * Time limit exceed 
 
 
 
