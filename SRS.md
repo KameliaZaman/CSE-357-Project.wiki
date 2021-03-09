@@ -15,8 +15,14 @@ Sabrina Afrin Toma (304)\
 # Chapter 1
 ## Introduction
 ### 1.1  Purpose
+To Create a " " Web Application that provides the ability, without being physically presented in classroom, to manage classes and examinations, keep record of each class, review lectures immediately, submit assignments and communicate with peers and professors, make available question banks of previous tutorials and semesters and solve, make economical-friendly, take benefits of auto-grading that lessens the stress of checking answer scripts manually, check plagiarism of each answer, make flexible learning schedules.
 ### 1.2  Intended Audience
+1. Developers
+2. Project testers
+3. Marketing managers
 ### 1.3  Intended Use
+1. Developers
+
 ### 1.4  Product Scope
 Basically this web based application is for students and teachers to conduct classes and examinations remotely. This is completely a new application that we will build from scratch which will contain some features and will ease up the difficulties that students and teachers are facing when they can’t conduct offline classes and examinations.
 
