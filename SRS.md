@@ -22,6 +22,13 @@ To Create a " " Web Application that provides the ability, without being physica
 3. Marketing managers
 ### 1.3  Intended Use
 1. Developers
+       Developers can use this SRS to easily understand what’s the project about, which part they should focus more, which part to improve, find if there is any scope to add new features or function for any upgrade.
+
+2. Project testers
+       Testers can use this SRS to test the software as per requirements. This will make the testing more organised as from SRS testers can easily get the idea where to look and what error or bug they should be looking for.
+
+3. Marketing managers
+       Marketing department can use this SRS to get an idea about what they are going to promote and what are the features of this project and how this features will help the clients or users.
 
 ### 1.4  Product Scope
 Basically this web based application is for students and teachers to conduct classes and examinations remotely. This is completely a new application that we will build from scratch which will contain some features and will ease up the difficulties that students and teachers are facing when they can’t conduct offline classes and examinations.
