@@ -72,7 +72,7 @@ Operating Environment for Online class and Examination application are:
 
 ### 2.4 Constraints
 1. We have to develop the application in the java programming language.
-1. The developed application must work in the client's operating system which can be Unix, Windows, or Mac Os.
+1. The developed application must work in the client's operating system which can be Unix, Windows, Mac, or Android.
 1. We have to complete this app within 4 months.
 
 ### 2.5 Assumption
