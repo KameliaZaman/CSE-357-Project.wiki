@@ -208,3 +208,31 @@ I want to read articles on various topic so that I can enrich my knowledge.
   - Check your internet connection .
 
 ## 3.2 Non Functional Requirements
+**Performance Requirement**
+- Each page must load within a few seconds.
+- The Application should be capable enough to handle a minimum number of students ,who can affect with its positive performance. 
+- Response to any kind of user interaction within a few seconds
+- The application should be portable. So moving from one OS to other OS does not create any problem.
+- Each request should be processed within 10 seconds.
+
+**Audit Tracking**
+- Privacy of information, the export of restricted technologies, intellectual property rights, etc. should be audited.
+- Every unsuccessful attempt by a user to access an item of data shall be recorded on an audit trail.
+
+**Safety Requirements:**
+- The system won't cause of harm of any users.
+
+**Security Requirements:**
+- Student information should be protected by strong database management system.
+**Error Handling:**
+- The system should be able to recover any kind of error or at least show a message as response.
+
+# Appendix A
+## Glossary
+**SRS** : A software requirements specification (SRS) is a document that captures complete description about how the system is expected to perform .It lays the framework that every team involved in development will follow. It’s used to provide critical information to multiple teams — development, quality assurance, operations, and maintenance.  
+
+**SQL** : SQL (Structured Query Language) is a domain-specific language used in programming and designed for managing data held in a relational database management system (RDBMS), or for stream processing in a relational data stream management system (RDSMS). It is particularly useful in handling structured data.
+
+**OS** : An operating system (OS) is system software that manages computer hardware, software resources, and provides common services for computer programs. For hardware functions such as input and output and memory allocation, the operating system acts as an intermediary between programs and the computer hardware
+
+
