@@ -61,6 +61,17 @@ Goals:
 1. For unstable network connection, during the sudden test, any student can get disconnected.
 2. Too many user at a same time can cause traffic.
 3. As the storage is fixed, too many files can cause storage exceed.
+#Chapter 2
+##Overall Description
+We are going to build a web based application that will provide very useful services to both students and teachers when it's difficult for them to conduct offline classes. It will be a common platform for service takers (students and teachers) and service provider (institution authority). This is completely a new product and we are going to build it from scratch.
+
+###User Classes and Characteristics
+This application helps teachers to take online classes mainly in this pandemic situation. But still applicable after ending the pandemic as this application have many ways to keep lecture updated and helps student to have a good preparation and teacher can easily track on their students. 
+1.  users can be teachers 
+2.  users can be students 
+
+###User Needs
+This application is for taking online classes also share materials through online platform. Teachers can be interactive in this way and students can have the best help from teachers as well as their friends. They can view lectures , slides also take exam to have a brainstorming. Also they can browse the articles . Teachers can give advices also can announce a important issues. Students have a subject code to login the particular class and access the materials
 
 # Chapter 3
 ## Requirements
