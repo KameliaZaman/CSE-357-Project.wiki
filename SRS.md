@@ -63,7 +63,7 @@ Goals:
 3. As the storage is fixed, too many files can cause storage exceed.
 #Chapter 2
 ##Overall Description
-We are going to build a web based application that will provide very useful services to both students and teachers when it's difficult for them to conduct offline classes. It will be a common platform for service takers (students and teachers) and service provider (institution authority). This is completely a new product and we are going to build it from scratch.
+We are going to build a web based application that will provide very useful services to both students and teachers when it's difficult for them to conduct offline classes. It will be a common platform for service takers (students and teachers) and service provider (institution authority). This is completely a new product and we are going to build it from scratch. \
 
 ###User Classes and Characteristics
 This application helps teachers to take online classes mainly in this pandemic situation. But still applicable after ending the pandemic as this application have many ways to keep lecture updated and helps student to have a good preparation and teacher can easily track on their students. 
