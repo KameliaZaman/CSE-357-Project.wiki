@@ -14,7 +14,7 @@ Sabrina Afrin Toma (304)\
 
 # Chapter 1
 ## Introduction
-For decades, education was relegated to stifling classrooms with blackboards and uncomfortable desks. Today, students of all ages and experience levels have far more options including online classes. Again there is sometimes when doing classes and giving examinations physically can become very tough such as global pandemic, critical weather etc, Then online educational portal can be more reliable.
+For decades, education was relegated to stifling classrooms with blackboards and uncomfortable desks. Today, students of all ages and experience levels have far more options including online classes. Again there is sometimes when doing classes and giving examinations physically can become very tough such as global pandemic, critical weather etc, then online educational portal can be more reliable.
 ### 1.1  Purpose
 To Create this Web Application that provides the ability, without being physically presented in classroom, to manage classes and examinations, keep record of each class, review lectures immediately, submit assignments and communicate with peers and professors, make available question banks of previous tutorials and semesters and solve, make economical-friendly, take benefits of auto-grading that lessens the stress of checking answer scripts manually, check plagiarism of each answer, make flexible learning schedules.
 ### 1.2  Intended Audience
@@ -26,7 +26,7 @@ To Create this Web Application that provides the ability, without being physical
        Developers can use this SRS to easily understand what’s the project about, which part they should focus more, which part to improve, find if there is any scope to add new features or function for any upgrade.
 
 * Project testers: 
-       Testers can use this SRS to test the software as per requirements. This will make the testing more organised as from SRS testers can easily get the idea where to look and what error or bug they should be looking for.
+       Testers can use this SRS to test the software as per requirements. This will make the testing more organized as from SRS testers can easily get the idea where to look and what error or bug they should be looking for.
 
 * Marketing managers: 
        Marketing department can use this SRS to get an idea about what they are going to promote and what are the features of this project and how this features will help the clients or users.
