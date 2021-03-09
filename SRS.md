@@ -34,7 +34,7 @@ To Create a " " Web Application that provides the ability, without being physica
 Basically this web based application is for students and teachers to conduct classes and examinations remotely. This is completely a new application that we will build from scratch which will contain some features and will ease up the difficulties that students and teachers are facing when they can’t conduct offline classes and examinations.
 
 Benefits of this web application:
-1. Both teachers and students can use Cov-19 exam app from home.
+1. Both teachers and students can use this app from home.
 2. Teachers can upload their class recordings for the students.
 3. Students can find lecture slides uploaded by their teachers.
 4. Teachers can keep a record of class attendance by taking a sudden test in the class and record the marks.
