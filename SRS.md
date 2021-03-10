@@ -137,7 +137,7 @@ Operating Environment for Online class and Examination application are:
   - Check your internet connection .
 
 4. As a student \
- I want recording of the class lectures so that I can view them later if I’d been absent in a class.
+ I want to have recent update over the topics so that I can catch the flow of classes.
 
 **Confirmation**
 - Success : 
