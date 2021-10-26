@@ -20,7 +20,7 @@ Tasmim Sultana(TS), Fatama Jannat Tisha(FJT), Kamelia Zaman Moon(KZM), Sabrina A
 
 | Action | Allocated team member(s) | deadline |
 | --- | --- | --- |
-| Action-1 | TS, FZT, KZM, SAT, US | 25/02/2021 |
-| Action-2 | TS, FZT, KZM, SAT, US | 25/02/2021 |
+| Action-1 | TS, FZT, KZM, SAT, US | 28/10/2021 |
+| Action-2 | TS, FZT, KZM, SAT, US | 28/10/2021 |
 
 
