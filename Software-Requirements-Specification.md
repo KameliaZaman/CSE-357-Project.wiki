@@ -1,0 +1,1 @@
+[Software Requirements Specification](https://github.com/KameliaZaman/CSE-357-Project/blob/main/Software%20Requirements%20Specification.pdf)
