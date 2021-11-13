@@ -1,1 +1,1 @@
-![Coding standard of sphinx](https://github.com/KameliaZaman/CSE-357-Project/blob/main/Coding_Standard.pdf)
+[Coding Standard of Sphnix](https://github.com/KameliaZaman/CSE-357-Project/blob/main/Coding_Standard.pdf)
