@@ -12,15 +12,15 @@ Link : [Using sphinx](https://www.woolseyworkshop.com/2020/07/17/documenting-pyt
 ### Source Code Documentation Example :
 **Source Code :**
 
-![Source Code of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/4.png)
-![Source Code of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/5.png)
+![Source Code of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/source_code1.png)
+![Source Code of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/source_code1.png)
 
 
 **Html Documentation :**
 
-![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/1.png)
-![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/2.png)
-![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/3.png)
+![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc1.png)
+![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc1.png)
+![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc1.png)
 
 
 
