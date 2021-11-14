@@ -13,7 +13,7 @@ Link : [Using sphinx](https://www.woolseyworkshop.com/2020/07/17/documenting-pyt
 **Source Code :**
 
 ![Source Code of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/source_code1.png)
-![Source Code of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/source_code1.png)
+![Source Code of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/source_code2.png)
 
 
 **Html Documentation :**
