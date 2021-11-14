@@ -1,1 +1,1 @@
-[Coding Standard of Sphnix](https://github.com/KameliaZaman/CSE-357-Project/blob/master/Coding_Standard.pdf)
+[Coding Standard of Python](https://github.com/KameliaZaman/CSE-357-Project/blob/master/Coding_Standard.pdf)
