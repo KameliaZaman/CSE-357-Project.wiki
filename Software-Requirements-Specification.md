@@ -1,1 +1,1 @@
-[Software Requirements Specification](hhttps://github.com/KameliaZaman/CSE-357-Project/blob/master/Software%20Requirements%20Specification.pdf)
+[Software Requirements Specification](https://github.com/KameliaZaman/CSE-357-Project/blob/master/Software%20Requirements%20Specification.pdf)
