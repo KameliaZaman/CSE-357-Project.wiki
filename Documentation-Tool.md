@@ -19,8 +19,8 @@ Link : [Using sphinx](https://www.woolseyworkshop.com/2020/07/17/documenting-pyt
 **Html Documentation :**
 
 ![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc1.png)
-![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc1.png)
-![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc1.png)
+![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc2.png)
+![HTML Documentation of javadoc](https://github.com/KameliaZaman/CSE-357-Project/blob/main/wiki_images/html_doc3.png)
 
 
 
